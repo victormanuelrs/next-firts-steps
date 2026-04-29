@@ -1,0 +1,13 @@
+.link {
+    margin-right: 0.5rem; 
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+}
+.link:hover {
+    text-decoration: underline;
+    color: #63b3ed;
+}
+.active-link {
+    color: #3182ce;
+}
